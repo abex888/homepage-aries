@@ -1,10 +1,20 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Halaman profil personal Aries — pendidik, pembelajar teknologi, dan penggemar pemrograman." />
-  <title>Profil Personal | Aries</title>
+  <meta name="description" content="Halaman profil personal Aries." />
+
+  <title>Homepage | Aries Aprilian</title>
+
+  <!-- FAVICON -->
+  <link
+    rel="icon"
+    type="image/jpeg"
+    href="https://raw.githubusercontent.com/abex888/abex-qrz-assets/main/images/profile/20241009_125536_039_3600.JPG"
+  />
+
   <style>
     :root {
       --bg: #f4f7fc;
@@ -16,11 +26,12 @@
       --primary: #315ee7;
       --primary-soft: #eaf0ff;
       --accent: #13a88a;
-      --shadow: 0 18px 55px rgba(34, 54, 100, .10);
+      --shadow: 0 18px 55px rgba(34,54,100,.10);
     }
+
     [data-theme="dark"] {
       --bg: #101827;
-      --surface: rgba(25, 37, 57, .9);
+      --surface: rgba(25,37,57,.9);
       --surface-solid: #192539;
       --text: #edf3ff;
       --muted: #a7b3c9;
@@ -30,234 +41,769 @@
       --accent: #50d6b7;
       --shadow: 0 18px 55px rgba(0,0,0,.25);
     }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
-      margin: 0; background:
+      margin: 0;
+      background:
         radial-gradient(circle at 10% 0%, rgba(49,94,231,.12), transparent 28rem),
         radial-gradient(circle at 100% 25%, rgba(19,168,138,.10), transparent 24rem),
         var(--bg);
-      color: var(--text); font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      line-height: 1.6; transition: background .25s, color .25s;
+      color: var(--text);
+      font-family: Inter, system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      transition: background .25s, color .25s;
     }
-    a { color: inherit; }
-    .container { width: min(1080px, calc(100% - 36px)); margin: auto; }
-    header { padding: 22px 0; }
-    .nav { display:flex; justify-content:space-between; align-items:center; gap:16px; }
-    .brand { font-weight:800; letter-spacing:-.04em; font-size:1.1rem; }
-    .brand span { color:var(--primary); }
-    .nav-right { display:flex; align-items:center; gap:18px; }
-    .nav-links { display:flex; gap:18px; color:var(--muted); font-size:.9rem; }
-    .nav-links a { text-decoration:none; }
-    .nav-links a:hover { color:var(--primary); }
+
+    a {
+      color: inherit;
+    }
+
+    .container {
+      width: min(1080px, calc(100% - 36px));
+      margin: auto;
+    }
+
+    header {
+      padding: 22px 0;
+    }
+
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .brand {
+      font-weight: 800;
+      letter-spacing: -.04em;
+      font-size: 1.1rem;
+    }
+
+    .brand span {
+      color: var(--primary);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
     button {
-      border:1px solid var(--line); background:var(--surface-solid); color:var(--text);
-      border-radius:999px; padding:9px 13px; cursor:pointer; font:inherit;
+      border: 1px solid var(--line);
+      background: var(--surface-solid);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 9px 13px;
+      cursor: pointer;
+      font: inherit;
     }
-    button:hover { border-color:var(--primary); }
-    .hero { display:grid; grid-template-columns:1.35fr .65fr; gap:26px; align-items:stretch; padding:48px 0 28px; }
-    .hero-copy, .profile-card, .panel {
-      background:var(--surface); border:1px solid var(--line); border-radius:26px;
-      box-shadow:var(--shadow); backdrop-filter:blur(12px);
+
+    button:hover {
+      border-color: var(--primary);
     }
-    .hero-copy { padding:clamp(28px,5vw,54px); }
-    .eyebrow { color:var(--primary); font-weight:750; letter-spacing:.12em; text-transform:uppercase; font-size:.75rem; }
-    h1 { font-size:clamp(2.6rem,7vw,5rem); line-height:1.02; letter-spacing:-.065em; margin:14px 0 18px; }
-    h1 span { color:var(--primary); }
-    .lead { max-width:650px; color:var(--muted); font-size:1.08rem; }
-    .actions { display:flex; flex-wrap:wrap; gap:11px; margin-top:27px; }
-    .primary-btn { background:var(--primary); color:white; border-color:var(--primary); text-decoration:none; padding:11px 18px; border-radius:999px; font-weight:700; }
-    .secondary-btn { text-decoration:none; border:1px solid var(--line); padding:10px 17px; border-radius:999px; color:var(--text); }
-    .profile-card { padding:28px; display:flex; flex-direction:column; justify-content:space-between; min-height:310px; }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.35fr .65fr;
+      gap: 26px;
+      align-items: stretch;
+      padding: 48px 0 28px;
+    }
+
+    .hero-copy,
+    .profile-card,
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(12px);
+    }
+
+    .hero-copy {
+      padding: clamp(28px,5vw,54px);
+    }
+
+    .eyebrow {
+      color: var(--primary);
+      font-weight: 750;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      font-size: .75rem;
+    }
+
+    h1 {
+      font-size: clamp(2.6rem,7vw,5rem);
+      line-height: 1.02;
+      letter-spacing: -.065em;
+      margin: 14px 0 18px;
+    }
+
+    h1 span {
+      color: var(--primary);
+    }
+
+    .lead {
+      max-width: 650px;
+      color: var(--muted);
+      font-size: 1.08rem;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 11px;
+      margin-top: 27px;
+    }
+
+    .primary-btn {
+      background: var(--primary);
+      color: white;
+      border-color: var(--primary);
+      text-decoration: none;
+      padding: 11px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+
+    .secondary-btn {
+      text-decoration: none;
+      border: 1px solid var(--line);
+      padding: 10px 17px;
+      border-radius: 999px;
+    }
+
+    .profile-card {
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 310px;
+    }
+
     .avatar {
-      width:76px; height:76px; border-radius:24px; display:grid; place-items:center;
-      color:white; font-size:2rem; font-weight:850; background:linear-gradient(135deg,#315ee7,#13a88a);
-      box-shadow:0 12px 28px rgba(49,94,231,.25);
+      width: 90px;
+      height: 90px;
+      border-radius: 24px;
+      object-fit: cover;
+      box-shadow: 0 12px 28px rgba(49,94,231,.25);
     }
-    .profile-card h2 { margin:18px 0 2px; font-size:1.5rem; }
-    .role { color:var(--muted); margin:0; }
-    .mini-stats { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:22px; }
-    .stat { padding:13px; border-radius:16px; background:var(--primary-soft); }
-    .stat strong { display:block; color:var(--primary); font-size:1rem; }
-    .stat small { color:var(--muted); }
-    section { padding:25px 0; }
-    .section-head { display:flex; justify-content:space-between; align-items:end; gap:15px; margin-bottom:18px; }
-    h2.section-title { margin:0; font-size:1.65rem; letter-spacing:-.04em; }
-    .section-note { color:var(--muted); margin:4px 0 0; font-size:.92rem; }
-    .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
-    .panel { padding:23px; box-shadow:none; }
-    .icon { width:42px; height:42px; display:grid; place-items:center; border-radius:14px; background:var(--primary-soft); color:var(--primary); font-size:1.25rem; }
-    .panel h3 { margin:14px 0 6px; font-size:1.08rem; }
-    .panel p { color:var(--muted); margin:0; font-size:.94rem; }
-    .tags { display:flex; flex-wrap:wrap; gap:9px; margin-top:14px; }
-    .tag { padding:7px 11px; border-radius:999px; background:var(--primary-soft); color:var(--primary); font-size:.82rem; font-weight:650; }
-    .about { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
-    .about .panel { padding:26px; }
-    .about ul { margin:12px 0 0; padding-left:19px; color:var(--muted); }
-    .about li { margin:7px 0; }
-    .quote { border-left:3px solid var(--accent); padding:4px 0 4px 16px; color:var(--muted); font-size:1.03rem; }
-    footer { padding:35px 0 45px; color:var(--muted); text-align:center; font-size:.88rem; }
-    .clock { font-variant-numeric:tabular-nums; color:var(--muted); font-size:.88rem; }
+
+    .profile-card h2 {
+      margin: 18px 0 2px;
+      font-size: 1.5rem;
+    }
+
+    .role {
+      color: var(--muted);
+      margin: 0;
+    }
+
+    .mini-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .stat {
+      padding: 13px;
+      border-radius: 16px;
+      background: var(--primary-soft);
+    }
+
+    .stat strong {
+      display: block;
+      color: var(--primary);
+    }
+
+    .stat small {
+      color: var(--muted);
+    }
+
+    section {
+      padding: 25px 0;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 15px;
+      margin-bottom: 18px;
+    }
+
+    h2.section-title {
+      margin: 0;
+      font-size: 1.65rem;
+      letter-spacing: -.04em;
+    }
+
+    .section-note {
+      color: var(--muted);
+      margin: 4px 0 0;
+      font-size: .92rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 16px;
+    }
+
+    .panel {
+      padding: 23px;
+      box-shadow: none;
+    }
+
+    .icon {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border-radius: 14px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: 1.25rem;
+    }
+
+    .panel h3 {
+      margin: 14px 0 6px;
+      font-size: 1.08rem;
+    }
+
+    .panel p {
+      color: var(--muted);
+      margin: 0;
+      font-size: .94rem;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 14px;
+    }
+
+    .tag {
+      padding: 7px 11px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-size: .82rem;
+      font-weight: 650;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .about .panel {
+      padding: 26px;
+    }
+
+    .about ul {
+      margin: 12px 0 0;
+      padding-left: 19px;
+      color: var(--muted);
+    }
+
+    .about li {
+      margin: 7px 0;
+    }
+
+    .quote {
+      border-left: 3px solid var(--accent);
+      padding: 4px 0 4px 16px;
+      color: var(--muted);
+      font-size: 1.03rem;
+    }
+
+    /* BAGIAN KARYA */
+
+    .project-card {
+      overflow: hidden;
+      position: relative;
+      transition: transform .25s, box-shadow .25s;
+    }
+
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow);
+    }
+
+    .project-cover {
+      min-height: 190px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #18264b, #315ee7, #13a88a);
+      color: white;
+      font-size: 3.5rem;
+      border-radius: 18px;
+      margin-bottom: 18px;
+    }
+
+    .project-label {
+      display: inline-block;
+      font-size: .72rem;
+      font-weight: 750;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      margin-bottom: 5px;
+    }
+
+    .project-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 18px;
+      padding: 10px 17px;
+      border-radius: 999px;
+      background: var(--primary);
+      color: white;
+      text-decoration: none;
+      font-size: .88rem;
+      font-weight: 700;
+      transition: opacity .2s;
+    }
+
+    .project-link:hover {
+      opacity: .85;
+    }
+
+    .clock {
+      font-variant-numeric: tabular-nums;
+      color: var(--muted);
+      font-size: .88rem;
+    }
+
+    footer {
+      padding: 35px 0 45px;
+      color: var(--muted);
+      text-align: center;
+      font-size: .88rem;
+    }
+
     @media (max-width:760px) {
-      .hero { grid-template-columns:1fr; padding-top:25px; }
-      .grid { grid-template-columns:1fr; }
-      .about { grid-template-columns:1fr; }
-      .nav-links { display:none; }
-      .profile-card { min-height:260px; }
+      .hero {
+        grid-template-columns: 1fr;
+        padding-top: 25px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .about {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-links {
+        display: none;
+      }
+
+      .profile-card {
+        min-height: 260px;
+      }
     }
   </style>
 </head>
+
 <body>
+
+  <!-- NAVIGASI -->
+
   <header class="container">
-    <nav class="nav" aria-label="Navigasi utama">
+    <nav class="nav">
       <div class="brand">ARIES<span>.</span></div>
+
       <div class="nav-right">
         <div class="nav-links">
           <a href="#tentang">Tentang</a>
           <a href="#fokus">Fokus</a>
+          <a href="#karya">Karya</a>
           <a href="#karakter">Preferensi</a>
         </div>
-        <button id="themeToggle" type="button" aria-label="Ganti tema">☾ Tema</button>
+
+        <button id="themeToggle">☾ Tema</button>
       </div>
     </nav>
   </header>
 
   <main class="container">
+
+    <!-- HERO -->
+
     <div class="hero">
+
       <div class="hero-copy">
         <div class="eyebrow">Profil personal</div>
+
         <h1>Halo, saya <span>Aries.</span></h1>
-        <p class="lead">Seorang pendidik bahasa Inggris yang juga tertarik pada pemrograman Python, teknologi, dan pemanfaatan kreativitas digital untuk membuat pekerjaan lebih bermakna.</p>
+
+        <p class="lead">
+          Seorang pendidik bahasa Inggris yang juga tertarik
+          pada pemrograman Python, teknologi, dan pemanfaatan
+          kreativitas digital untuk membuat pekerjaan lebih bermakna.
+        </p>
+
         <div class="actions">
           <a class="primary-btn" href="#tentang">Kenali saya</a>
-          <a class="secondary-btn" href="#fokus">Lihat minat & fokus</a>
+          <a class="secondary-btn" href="#karya">Lihat karya</a>
         </div>
       </div>
 
       <aside class="profile-card">
+
         <div>
-          <div class="avatar" aria-hidden="true">A</div>
+          <img
+            class="avatar"
+            src="https://raw.githubusercontent.com/abex888/abex-qrz-assets/main/images/profile/20241009_125536_039_3600.JPG"
+            alt="Foto profil Aries"
+          />
+
           <h2>Aries</h2>
           <p class="role">English Teacher · Python Programming</p>
         </div>
+
         <div class="mini-stats">
-          <div class="stat"><strong>Pendidikan</strong><small>Bahasa Inggris</small></div>
-          <div class="stat"><strong>Teknologi</strong><small>Python & digital tools</small></div>
+          <div class="stat">
+            <strong>Pendidikan</strong>
+            <small>Bahasa Inggris</small>
+          </div>
+
+          <div class="stat">
+            <strong>Teknologi</strong>
+            <small>Python & digital tools</small>
+          </div>
         </div>
+
       </aside>
     </div>
 
+    <!-- TENTANG -->
+
     <section id="tentang">
+
       <div class="section-head">
         <div>
           <h2 class="section-title">Tentang Saya</h2>
-          <p class="section-note">Gambaran singkat berdasarkan hal-hal yang pernah saya kerjakan dan minati.</p>
+          <p class="section-note">
+            Gambaran singkat tentang aktivitas dan minat saya.
+          </p>
         </div>
-        <div class="clock" id="localClock">Memuat waktu…</div>
+
+        <div class="clock" id="localClock"></div>
       </div>
+
       <div class="about">
+
         <article class="panel">
           <div class="icon">✦</div>
+
           <h3>Pendidik yang berorientasi pada pembelajaran</h3>
-          <p>Saya berkecimpung dalam pengajaran bahasa Inggris dan penyusunan materi pembelajaran. Saya juga pernah mengembangkan soal berdasarkan tahapan pembelajaran seperti BKoF, MOT, dan JCOT.</p>
+
+          <p>
+            Saya berkecimpung dalam pengajaran bahasa Inggris
+            dan penyusunan materi pembelajaran. Saya juga
+            mengembangkan soal berdasarkan tahapan pembelajaran
+            seperti BKoF, MOT, dan JCOT.
+          </p>
         </article>
+
         <article class="panel">
           <div class="icon">⌘</div>
+
           <h3>Teknologi sebagai alat berkarya</h3>
-          <p>Saya memiliki ketertarikan pada pemrograman Python, teknologi digital, serta penggunaan AI untuk membantu proses belajar, bekerja, dan berkreasi.</p>
+
+          <p>
+            Saya memiliki ketertarikan pada pemrograman Python,
+            teknologi digital, serta penggunaan AI untuk membantu
+            proses belajar, bekerja, dan berkreasi.
+          </p>
         </article>
+
       </div>
     </section>
 
+    <!-- MINAT DAN FOKUS -->
+
     <section id="fokus">
+
       <div class="section-head">
         <div>
           <h2 class="section-title">Minat & Fokus</h2>
-          <p class="section-note">Beberapa bidang yang terlihat dari aktivitas dan permintaan saya.</p>
+          <p class="section-note">
+            Bidang yang menjadi bagian dari aktivitas saya.
+          </p>
         </div>
       </div>
+
       <div class="grid">
+
         <article class="panel">
           <div class="icon">📚</div>
+
           <h3>Pendidikan & Bahasa Inggris</h3>
-          <p>Pembuatan bahan ajar, latihan, asesmen, dan aktivitas pembelajaran yang terstruktur.</p>
-          <div class="tags"><span class="tag">English teaching</span><span class="tag">Assessment</span><span class="tag">Learning design</span></div>
+
+          <p>
+            Pembuatan bahan ajar, latihan, asesmen,
+            dan aktivitas pembelajaran yang terstruktur.
+          </p>
+
+          <div class="tags">
+            <span class="tag">English teaching</span>
+            <span class="tag">Assessment</span>
+            <span class="tag">Learning design</span>
+          </div>
         </article>
+
         <article class="panel">
           <div class="icon">🐍</div>
+
           <h3>Pemrograman</h3>
-          <p>Ketertarikan pada Python dan pemanfaatan teknologi untuk menyelesaikan kebutuhan praktis.</p>
-          <div class="tags"><span class="tag">Python</span><span class="tag">JavaScript</span><span class="tag">Web</span></div>
+
+          <p>
+            Ketertarikan pada Python dan pemanfaatan
+            teknologi untuk menyelesaikan kebutuhan praktis.
+          </p>
+
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">Web</span>
+          </div>
         </article>
+
         <article class="panel">
           <div class="icon">✧</div>
+
           <h3>Desain & AI</h3>
-          <p>Eksplorasi desain visual, pembuatan konten edukatif, dan penggunaan AI sebagai rekan berkarya.</p>
-          <div class="tags"><span class="tag">Visual design</span><span class="tag">AI tools</span><span class="tag">Creative work</span></div>
+
+          <p>
+            Eksplorasi desain visual, pembuatan konten edukatif,
+            dan penggunaan AI sebagai rekan berkarya.
+          </p>
+
+          <div class="tags">
+            <span class="tag">Visual design</span>
+            <span class="tag">AI tools</span>
+            <span class="tag">Creative work</span>
+          </div>
         </article>
+
       </div>
     </section>
 
+    <!-- BAGIAN KARYA BARU -->
+
+    <section id="karya">
+
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">Karya & Proyek</h2>
+          <p class="section-note">
+            Beberapa proyek digital yang saya kembangkan.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid">
+
+        <article class="panel project-card">
+
+          <div class="project-cover">
+            🎮
+          </div>
+
+          <span class="project-label">Interactive Web Application</span>
+
+          <h3>Dynamic Visual Novel</h3>
+
+          <p>
+            Aplikasi interactive storytelling berbasis AI.
+            Dunia dan karakter berkembang berdasarkan pilihan
+            serta tindakan pemain. Menggabungkan pengalaman
+            visual novel dengan generasi cerita dinamis.
+          </p>
+
+          <div class="tags">
+            <span class="tag">JavaScript</span>
+            <span class="tag">AI</span>
+            <span class="tag">Gemini API</span>
+            <span class="tag">Interactive Storytelling</span>
+          </div>
+
+          <a
+            class="project-link"
+            href="https://abex888.github.io/Dynamic-Visual-Novel/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Kunjungi Proyek ↗
+          </a>
+
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CARA BEKERJA -->
+
     <section id="karakter">
+
       <div class="section-head">
         <div>
           <h2 class="section-title">Cara Saya Bekerja</h2>
-          <p class="section-note">Preferensi yang tercermin dari cara saya meminta bantuan.</p>
+          <p class="section-note">
+            Preferensi yang tercermin dari aktivitas saya.
+          </p>
         </div>
       </div>
+
       <div class="about">
+
         <article class="panel">
           <h3>Hal yang saya utamakan</h3>
+
           <ul>
-            <li>Jawaban yang jelas, praktis, dan punya alasan yang kuat.</li>
-            <li>Hasil kerja yang rapi serta bisa langsung digunakan atau dikembangkan.</li>
+            <li>Jawaban yang jelas, praktis, dan punya alasan kuat.</li>
+            <li>Hasil kerja yang rapi serta bisa langsung digunakan.</li>
             <li>Teknologi yang membantu menyederhanakan pekerjaan.</li>
           </ul>
         </article>
+
         <article class="panel">
           <h3>Catatan personal</h3>
-          <p class="quote">Saya senang mengeksplorasi pertemuan antara pendidikan, teknologi, dan kreativitas—terutama ketika ide bisa diubah menjadi sesuatu yang benar-benar berguna.</p>
-          <p style="margin-top:14px;color:var(--muted);font-size:.85rem">Deskripsi ini merupakan rangkuman dari informasi yang pernah dibagikan, bukan penilaian kepribadian atau biodata resmi.</p>
+
+          <p class="quote">
+            Saya senang mengeksplorasi pertemuan antara pendidikan,
+            teknologi, dan kreativitas—terutama ketika ide bisa
+            diubah menjadi sesuatu yang benar-benar berguna.
+          </p>
+
+          <p style="margin-top:14px;color:var(--muted);font-size:.85rem">
+            Deskripsi ini merupakan rangkuman dari informasi
+            yang pernah dibagikan, bukan biodata resmi.
+          </p>
         </article>
+
       </div>
     </section>
+
   </main>
 
+  <!-- FOOTER -->
+
   <footer class="container">
-    <div>© <span id="year"></span> Aries · Dibuat dengan HTML, CSS, dan JavaScript.</div>
-    <div style="margin-top:5px">Halaman profil personal</div>
+    <div>
+      © <span id="year"></span> Aries.
+      Dibuat dengan HTML, CSS, dan JavaScript.
+    </div>
+
+    <div style="margin-top:5px">
+      Personal Profile & Portfolio
+    </div>
   </footer>
 
+  <!-- JAVASCRIPT -->
+
   <script>
-    // Tema terang/gelap
+
+    // DARK / LIGHT MODE
+
     const themeToggle = document.getElementById('themeToggle');
+
     const savedTheme = localStorage.getItem('aries-theme');
-    if (savedTheme) document.documentElement.dataset.theme = savedTheme;
+
+    if (savedTheme) {
+      document.documentElement.dataset.theme = savedTheme;
+    }
 
     function updateThemeButton() {
-      const dark = document.documentElement.dataset.theme === 'dark';
+      const dark =
+        document.documentElement.dataset.theme === 'dark';
+
       themeToggle.textContent = dark ? '☀ Tema' : '☾ Tema';
     }
+
     updateThemeButton();
 
     themeToggle.addEventListener('click', () => {
-      const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+
+      const next =
+        document.documentElement.dataset.theme === 'dark'
+          ? 'light'
+          : 'dark';
+
       document.documentElement.dataset.theme = next;
+
       localStorage.setItem('aries-theme', next);
+
       updateThemeButton();
+
     });
 
-    // Tahun dan jam lokal perangkat
-    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // TAHUN OTOMATIS
+
+    document.getElementById('year').textContent =
+      new Date().getFullYear();
+
+
+    // JAM DAN TANGGAL OTOMATIS
+
     const clock = document.getElementById('localClock');
+
     function updateClock() {
+
       clock.textContent = new Intl.DateTimeFormat('id-ID', {
-        weekday: 'long', day: 'numeric', month: 'long',
-        hour: '2-digit', minute: '2-digit', second: '2-digit'
+
+        weekday: 'long',
+        day: 'numeric',
+        month: 'long',
+        hour: '2-digit',
+        minute: '2-digit',
+        second: '2-digit'
+
       }).format(new Date());
+
     }
+
     updateClock();
+
     setInterval(updateClock, 1000);
+
   </script>
+
 </body>
 </html>
